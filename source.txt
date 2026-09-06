@@ -1,0 +1,33 @@
+REAL-TIME CURRENCY EXCHANGE RATE ANALYZER
+=========================================
+
+Project Data Sources:
+
+1. ExchangeRate-API
+https://www.exchangerate-api.com/
+
+Used for:
+- Real-time currency exchange rates
+- Currency conversion
+
+2. Frankfurter API
+https://www.frankfurter.app/
+
+Used for:
+- Historical exchange-rate data
+- USD to INR historical analysis
+
+Technologies Used:
+
+Python
+Streamlit
+Pandas
+Requests
+Plotly
+
+Project Purpose:
+
+To collect real-time currency exchange-rate data,
+clean and transform the data using Python and Pandas,
+perform statistical analysis, and visualize the results
+through an interactive Streamlit dashboard.
